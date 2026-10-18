@@ -46,8 +46,8 @@ export function SiteJsonLd() {
     },
     image: {
       "@type": "ImageObject",
-      url: absoluteUrl("/og.jpg"),
-      contentUrl: absoluteUrl("/og.jpg"),
+      url: absoluteUrl("/Social-Image.jpg"),
+      contentUrl: absoluteUrl("/Social-Image.jpg"),
       license: absoluteUrl("/terms"),
       acquireLicensePage: absoluteUrl("/contact"),
       creator: {

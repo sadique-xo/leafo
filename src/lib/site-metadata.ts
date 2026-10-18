@@ -9,9 +9,9 @@ export const siteShareTitle =
 /** Default description for Open Graph / Twitter cards (matches footer tagline) */
 export const siteShareDescription = footer.tagline;
 
-/** Default social share image (`public/og.jpg`, 1200×630) */
+/** Default social share image (`public/Social-Image.jpg`, 1200×630) */
 export const siteShareImage = {
-  url: "/og.jpg",
+  url: "/Social-Image.jpg",
   width: 1200,
   height: 630,
   alt: "LEAFO FRP planter in a sunlit courtyard — India's most diverse range of FRP planters and fiber pots",

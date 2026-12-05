@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { GoogleTagManager } from "@next/third-parties/google";
 import { Caveat, Inter, Newsreader, Geist } from "next/font/google";
 import "./globals.css";
 import { cn } from "@/lib/utils";
@@ -82,6 +83,7 @@ export default function RootLayout({
         cosmicScript.variable,
       )}
     >
+      <GoogleTagManager gtmId="GTM-P9RZ94SW" />
       <body className="min-h-full flex flex-col grain-bg">{children}</body>
     </html>
   );

@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/link";
 import { listAllProjectsAdmin } from "@/lib/cms/admin-queries";
 import { deleteProjectAction } from "@/app/admin/actions";
 import { Button, buttonVariants } from "@/components/ui/button";

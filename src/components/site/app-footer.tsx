@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/link";
 import { CornerFrame } from "@/components/site/corner-frame";
 import { InquiryTrigger } from "@/components/site/inquiry-trigger";
 import { SiteLogo } from "@/components/site/site-logo";

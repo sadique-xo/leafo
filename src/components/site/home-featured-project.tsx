@@ -1,5 +1,5 @@
 import Image from "next/image";
-import Link from "next/link";
+import Link from "@/components/link";
 import { Building2, Ruler, ShieldCheck } from "lucide-react";
 import { Reveal } from "@/components/motion/reveal";
 import { InquiryTrigger } from "@/components/site/inquiry-trigger";

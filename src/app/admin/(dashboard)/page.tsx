@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/link";
 import { buttonVariants } from "@/components/ui/button";
 import { Card, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { countInquiriesAdmin } from "@/lib/cms/admin-queries";

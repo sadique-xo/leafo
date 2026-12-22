@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/link";
 import { notFound } from "next/navigation";
 import { getProjectAdmin } from "@/lib/cms/admin-queries";
 import { resolveImageSrc } from "@/lib/cms/resolve-image-src";

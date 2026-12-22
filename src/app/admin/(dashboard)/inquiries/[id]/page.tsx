@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/link";
 import { notFound } from "next/navigation";
 import { deleteInquiryAction } from "@/app/admin/actions";
 import { getInquiryAdmin } from "@/lib/cms/admin-queries";

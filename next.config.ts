@@ -31,6 +31,18 @@ const nextConfig: NextConfig = {
   images: {
     remotePatterns,
   },
+  // Let browsers keep images for a day instead of asking Vercel again on every page view.
+  // These file names have no hash, so a replaced image can take up to a day to show.
+  async headers() {
+    return [
+      "/_next/image",
+      "/:dir(hero|products|logo)/:path*",
+      "/:file(.+\\.(?:jpg|jpeg|png|webp))",
+    ].map((source) => ({
+      source,
+      headers: [{ key: "Cache-Control", value: "public, max-age=86400, stale-while-revalidate=604800" }],
+    }));
+  },
 };
 
 export default nextConfig;
